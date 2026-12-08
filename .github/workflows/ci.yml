@@ -35,4 +35,3 @@ jobs:
       run-standards: ${{ inputs.run-release != 'false' }}
       run-security: ${{ inputs.run-security != 'false' }}
       container-suffix: base
-      run-codeql: false
